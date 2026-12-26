@@ -1,0 +1,21 @@
+PACKAGE QA ONLY — fictional parser fixtures, mocked isolation gate, actual ephemeral loopback HTTP fixture. Not lab evidence.
+
+test_closed (test_recon.Test.test_closed) ... ok
+test_cookie_redact (test_recon.Test.test_cookie_redact) ... ok
+test_external_link (test_recon.Test.test_external_link) ... ok
+test_failed_gate_prevents_scan (test_recon.Test.test_failed_gate_prevents_scan) ... STOP — incomplete run. See evidence/run-20261226T110352473957Z
+ok
+test_local_http_fixture (test_recon.Test.test_local_http_fixture) ... ok
+test_no_scope_confirmation (test_recon.Test.test_no_scope_confirmation) ... ok
+test_page_metadata (test_recon.Test.test_page_metadata) ... ok
+test_parse_valid (test_recon.Test.test_parse_valid) ... ok
+test_protocol_relative (test_recon.Test.test_protocol_relative) ... ok
+test_refuse_other_host (test_recon.Test.test_refuse_other_host) ... ok
+test_refuse_other_port (test_recon.Test.test_refuse_other_port) ... ok
+test_remove_query (test_recon.Test.test_remove_query) ... ok
+test_scan_error (test_recon.Test.test_scan_error) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.610s
+
+OK

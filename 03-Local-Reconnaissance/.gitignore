@@ -1,0 +1,15 @@
+.private/
+raw/
+.env
+.env.*
+!.env.example
+*.har
+*.pcap
+*.pcapng
+*.key
+*.pem
+*.log
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db

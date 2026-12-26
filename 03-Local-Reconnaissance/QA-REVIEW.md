@@ -1,0 +1,4 @@
+# Package QA
+13 automated tests passed. They cover parser behavior, rejection of unexpected addresses and ports, missing/failed scan data, URL query removal, external-reference rejection, cookie redaction, actual HTTP fixture and failed isolation gate preventing scan. The fixture and mock data are not real Juice Shop evidence.
+Workbook Lab network tab and Summary recalculated and visually inspected; 31 populated in-scope risk rows and 2 excluded rows. No Part A example commands or findings are reported as real. Workbook formula and worksheet-order checks passed.
+Live Kali, Docker and Nmap are unavailable in the authoring environment. Full end-to-end execution must be verified on the student's VM. Original workbook and Word template are credited to EdVyro; the Word report and signature remain pending actual observations.
